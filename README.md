@@ -1,4 +1,5 @@
 # Paradigmas de Programação — Atividade 26/08
+João Victor Lima Azevedo - 2022021127
 
 Programa em C com estrutura de tomada de decisão. Simula a venda de um produto com restrição de idade (bebida alcoólica, +18), verificando se o cliente pode comprar e se tem saldo suficiente, e emitindo um comprovante no final.
 
